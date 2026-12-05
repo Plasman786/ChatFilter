@@ -1,0 +1,5 @@
+name: ChatFilter
+version: '${project.version}'
+main: com.draxeofsnem.ChatFilterPlugin
+api-version: '1.21'
+description: Reusable Aho-Corasick chat moderation for Paper servers.
