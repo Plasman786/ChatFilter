@@ -1,0 +1,6 @@
+# Message shown to the person whose chat message was blocked.
+# Do not include the matched prohibited term in this message.
+blocked-message: "Message blocked: prohibited language detected."
+
+# Log player UUIDs, rule IDs and categories. Original message contents are not logged.
+log-blocked-messages: true
